@@ -2,8 +2,6 @@
 
 **An AI-powered learning agent that helps students create, track, and adapt personalized study plans for dense academic courses.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Hackathon Ready](https://img.shields.io/badge/Hackathon-Ready-brightgreen)](https://github.com)
 
 ## 🎯 Overview
 
@@ -101,28 +99,6 @@ npm run dev
 npm start
 ```
 
-### Environment Variables
-
-**Backend (.env)**
-```env
-PORT=5000
-MONGODB_URI=mongodb://localhost:27017/studyplan
-OPENAI_API_KEY=your_key_here
-JWT_SECRET=your_secret_here
-NODE_ENV=development
-```
-
-**Frontend (.env)**
-```env
-REACT_APP_API_URL=http://localhost:5000/api
-```
-
-## 📖 Documentation
-
-- [API Specification](./docs/API_SPEC.md) - Complete REST API documentation
-- [RAG Pipeline](./docs/RAG_PIPELINE.md) - Retrieval-Augmented Generation details
-- [Algorithms](./docs/ALGORITHMS.md) - Study planning and mastery algorithms
-- [Deployment Guide](./docs/DEPLOYMENT.md) - Production deployment instructions
 
 ## 🎮 Demo Flows
 
@@ -183,13 +159,6 @@ cd frontend
 npm test
 ```
 
-## 📝 License
-
-MIT License - see [LICENSE](./LICENSE) file for details
-
-## 🤝 Contributing
-
-This is a hackathon submission. For improvements, please open an issue or submit a PR.
 
 ## 👥 Authors
 
