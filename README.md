@@ -99,28 +99,6 @@ npm run dev
 npm start
 ```
 
-### Environment Variables
-
-**Backend (.env)**
-```env
-PORT=5000
-MONGODB_URI=mongodb://localhost:27017/studyplan
-OPENAI_API_KEY=your_key_here
-JWT_SECRET=your_secret_here
-NODE_ENV=development
-```
-
-**Frontend (.env)**
-```env
-REACT_APP_API_URL=http://localhost:5000/api
-```
-
-## 📖 Documentation
-
-- [API Specification](./docs/API_SPEC.md) - Complete REST API documentation
-- [RAG Pipeline](./docs/RAG_PIPELINE.md) - Retrieval-Augmented Generation details
-- [Algorithms](./docs/ALGORITHMS.md) - Study planning and mastery algorithms
-- [Deployment Guide](./docs/DEPLOYMENT.md) - Production deployment instructions
 
 ## 🎮 Demo Flows
 
@@ -158,10 +136,7 @@ studyplan-copilot/
 ├── docs/              # Documentation
 └── README.md          # This file
 ```
-
-See [Folder Structure](./docs/FOLDER_STRUCTURE.md) for detailed breakdown.
-
-## 🔒 Safety & Constraints
+ 🔒 Safety & Constraints
 
 - ✅ No verbatim textbook copying (paraphrase with citations)
 - ✅ All answers include source citations
@@ -181,13 +156,7 @@ cd frontend
 npm test
 ```
 
-## 📝 License
 
-MIT License - see [LICENSE](./LICENSE) file for details
-
-## 🤝 Contributing
-
-This is a hackathon submission. For improvements, please open an issue or submit a PR.
 
 ## 👥 Authors
 
