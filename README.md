@@ -2,8 +2,6 @@
 
 **An AI-powered learning agent that helps students create, track, and adapt personalized study plans for dense academic courses.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Hackathon Ready](https://img.shields.io/badge/Hackathon-Ready-brightgreen)](https://github.com)
 
 ## 🎯 Overview
 
